@@ -1,0 +1,263 @@
+
+.student-report-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #17243a;
+}
+
+.student-report-header,
+.student-report-title,
+.student-report-form-footer,
+.student-report-card-top,
+.student-report-history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.student-report-title {
+  justify-content: flex-start;
+  color: #17365f;
+}
+
+.student-report-title h3 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.student-report-header p,
+.student-report-history-heading p {
+  color: #68768a;
+  margin: 7px 0 0;
+  font-size: 14px;
+}
+
+.student-report-refresh,
+.student-report-form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #17365f;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.student-report-refresh:disabled,
+.student-report-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.student-report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e1e7ef;
+  border-radius: 12px;
+}
+
+.student-report-form h4,
+.student-report-history h4 {
+  margin: 0 0 8px;
+  color: #17365f;
+  font-size: 18px;
+}
+
+.student-report-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #34445a;
+}
+
+.student-report-form select,
+.student-report-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d6deea;
+  border-radius: 8px;
+  background: #fff;
+  color: #17243a;
+  font: inherit;
+  outline: none;
+}
+
+.student-report-form select:focus,
+.student-report-form textarea:focus {
+  border-color: #315f96;
+  box-shadow: 0 0 0 3px rgba(49, 95, 150, 0.1);
+}
+
+.student-report-form textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.student-report-form-footer {
+  margin-top: 5px;
+}
+
+.student-report-form-footer span {
+  color: #78869a;
+  font-size: 12px;
+}
+
+.student-report-alert {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.student-report-alert.error {
+  color: #a32e2e;
+  background: #fff0f0;
+}
+
+.student-report-alert.success {
+  color: #176b45;
+  background: #eaf8f0;
+}
+
+.student-report-history {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.student-report-history-heading > span {
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #edf2f8;
+  color: #315174;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.student-report-empty {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 25px;
+  border: 1px dashed #ccd6e3;
+  border-radius: 10px;
+  color: #8390a2;
+  text-align: center;
+}
+
+.student-report-empty h4,
+.student-report-empty p {
+  margin: 0;
+}
+
+.student-report-empty h4 {
+  color: #34445a;
+}
+
+.student-report-empty p {
+  font-size: 13px;
+}
+
+.student-report-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.student-report-card {
+  padding: 18px;
+  border: 1px solid #e1e7ef;
+  border-radius: 10px;
+  background: white;
+}
+
+.student-report-teacher {
+  font-size: 13px;
+  font-weight: 600;
+  color: #315174;
+}
+
+.student-report-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.student-report-status.pending {
+  background: #fff5df;
+  color: #96620c;
+}
+
+.student-report-status.reviewing {
+  background: #eaf2ff;
+  color: #245a9c;
+}
+
+.student-report-status.resolved {
+  background: #e8f7ee;
+  color: #247448;
+}
+
+.student-report-message {
+  margin: 16px 0;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.student-report-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #8792a2;
+  font-size: 12px;
+}
+
+.report-spinner {
+  animation: report-spin 1s linear infinite;
+}
+
+@keyframes report-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .student-report-header,
+  .student-report-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-report-form {
+    padding: 16px;
+  }
+
+  .student-report-form-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-report-form-footer button {
+    width: 100%;
+  }
+}

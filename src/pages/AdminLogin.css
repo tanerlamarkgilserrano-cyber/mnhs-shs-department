@@ -1,0 +1,172 @@
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #f5f4ef;
+  font-family: "DM Sans", sans-serif;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(30, 40, 60, 0.08);
+}
+
+/* MNHS SCHOOL LOGO */
+
+.admin-icon {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  padding: 0;
+  overflow: hidden;
+  background: #f8f1e3;
+  border: 1px solid #eee2c8;
+  border-radius: 16px;
+  box-sizing: border-box;
+}
+
+.admin-login-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  padding: 3px;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.admin-eyebrow {
+  color: #a17a34;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.admin-login-card h1 {
+  margin: 8px 0;
+  color: #18253b;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+}
+
+.admin-description {
+  margin-bottom: 28px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+.admin-login-card label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #26344b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-login-card input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #deded8;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.admin-login-card input:focus {
+  border-color: #b38a3e;
+  box-shadow: 0 0 0 3px rgba(179, 138, 62, 0.12);
+}
+
+/* SIGN IN BUTTON */
+
+.admin-login-card button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: #18253b;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-login-card button:hover {
+  background: #263c5d;
+}
+
+.admin-login-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ERROR */
+
+.admin-error {
+  padding: 12px;
+  border-radius: 8px;
+  color: #a52e2e;
+  background: #fff0f0;
+  font-size: 13px;
+}
+
+/* FOOTER */
+
+.admin-footer {
+  margin-top: 24px;
+  color: #999;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* LOADING */
+
+.admin-spinner {
+  animation: admin-spin 1s linear infinite;
+}
+
+@keyframes admin-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .admin-login-page {
+    padding: 16px;
+  }
+
+  .admin-login-card {
+    padding: 28px 22px;
+  }
+
+  .admin-login-card h1 {
+    font-size: 28px;
+  }
+}
