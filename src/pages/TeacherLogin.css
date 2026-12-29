@@ -215,3 +215,52 @@
     font-size: 25px;
   }
 }
+
+.teacher-forgot-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -10px;
+  margin-bottom: 16px;
+}
+
+.teacher-forgot-link,
+.teacher-forgot-back {
+  border: 0;
+  background: transparent;
+  color: #a77b24;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.teacher-forgot-link:hover,
+.teacher-forgot-back:hover {
+  text-decoration: underline;
+}
+
+.teacher-forgot-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.teacher-reset-success {
+  text-align: center;
+  color: #26734d;
+}
+
+.teacher-reset-success h2 {
+  color: #17365d;
+  font-size: 21px;
+}
+
+.teacher-reset-success p {
+  color: #68778a;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}

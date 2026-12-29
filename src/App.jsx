@@ -42,6 +42,7 @@ import "./App.css";
 import { supabase } from "./lib/supabase";
 
 import AdminLogin from "./pages/AdminLogin.jsx";
+import ResetPassword from "./pages/ResetPassword.jsx";
 import AdminDashboard from "./pages/AdminDashboard.jsx";
 import TeacherLogin from "./pages/TeacherLogin.jsx";
 import TeacherDashboard from "./pages/TeacherDashboard.jsx";
@@ -3092,6 +3093,7 @@ function App() {
       <Route path="/contact" element={<PublicPageContent />} />
       <Route path="/student" element={<PublicPageContent />} />
 
+      <Route path="/reset-password" element={<ResetPassword />} />
       <Route path="/admin/login" element={<AdminLogin />} />
       <Route path="/admin/dashboard" element={<AdminDashboard />} />
 
